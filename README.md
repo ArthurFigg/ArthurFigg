@@ -1,157 +1,95 @@
-<h1 align="center">👋 Olá, sou Arthur Malagris</h1>
+<div align="center">
+<picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/abertura-m.svg"><img src="assets/atlas-v5/abertura.svg" alt="Arthur Malagris. Desenvolvedor Python, engenharia de IA aplicada e dados. Estagiário na Light e estudante na Infnet." width="100%"></picture>
+<picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/rumo-m.svg"><img src="assets/atlas-v5/rumo.svg" alt="Objetivo: oportunidades júnior em engenharia de IA aplicada e backend Python. Aplicações, integração de LLMs e avaliação de resultados." width="100%"></picture>
+<picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/trajetoria-m.svg"><img src="assets/atlas-v5/trajetoria.svg" alt="Trajetória: jovem aprendiz em 2023, auxiliar de cartório em 2025, Light em outubro de 2026. Análise de Sistemas na Infnet." width="100%"></picture>
+<picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/competencias-m.svg"><img src="assets/atlas-v5/competencias.svg" alt="Mapa detalhado de quatro domínios técnicos: backend e arquitetura, dados e automação, IA aplicada e avaliação, engenharia e qualidade. Cada domínio apresenta tecnologias, práticas e evidências ligadas a projetos ou à experiência na Light." width="100%"></picture>
+<a href="https://github.com/ArthurFigg/FormMaster"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/formmaster-m.svg"><img src="assets/atlas-v5/formmaster.svg" alt="FormMaster. Motor de classificação isolado da API e do banco. Formulário, regras e grupos." width="100%"></picture></a>
+<a href="https://github.com/ArthurFigg/content-report-ai"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/content-report-m.svg"><img src="assets/atlas-v5/content-report.svg" alt="content-report-ai. Pipeline de dados: CSV, tratamento, análise e PDF por e-mail." width="100%"></picture></a>
+<a href="https://github.com/ArthurFigg/rag-ajuste-fino"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/rag-m.svg"><img src="assets/atlas-v5/rag.svg" alt="rag-ajuste-fino. Três configurações, 46 perguntas, nenhuma melhoria comprovada." width="100%"></picture></a>
+<a href="https://github.com/ArthurFigg/claude-dev-flow"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/claude-flow-m.svg"><img src="assets/atlas-v5/claude-flow.svg" alt="claude-dev-flow. Especificações, testes anteriores ao código e conferência." width="100%"></picture></a>
+<a href="https://arthurfigg.github.io/jardim-rag/"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/pesquisa-rag-m.svg"><img src="assets/atlas-v5/pesquisa-rag.svg" alt="RAG ou só a busca por palavras? Comparação de métodos de busca." width="100%"></picture></a>
+<a href="https://arthurfigg.github.io/jardim-testes-que-pegam-erro/"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/pesquisa-testes-m.svg"><img src="assets/atlas-v5/pesquisa-testes.svg" alt="Seus testes pegam erro de verdade? Experimentos com testes." width="100%"></picture></a>
+<a href="https://www.linkedin.com/in/arthur-figueiredo-"><picture><source media="(max-width: 540px)" srcset="assets/atlas-v5/fecho-m.svg"><img src="assets/atlas-v5/fecho.svg" alt="Arthur Malagris. Perfil profissional." width="100%"></picture></a>
+</div>
 
-<p align="center">
-  Desenvolvedor back-end, apaixonado por Python, APIs REST e boas práticas de código.<br>
-  Também meço o que construo: fluxo de desenvolvimento com IA, busca em notas (RAG) e testes, com os resultados publicados.
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/arthur-figueiredo-">LinkedIn</a>　·　<a href="mailto:arthurmalagris@gmail.com">E-mail</a>　·　<a href="https://github.com/ArthurFigg?tab=repositories">Repositórios</a></p>
 
----
+<details>
+<summary><b>Versão em texto · carreira, competências e projetos</b></summary>
 
-## ⭐ Em destaque
+Sou estudante de Análise de Sistemas de Computação na Infnet e estagiário de dados na Light. Construo aplicações em Python, integro modelos de linguagem e avalio os resultados com testes e experimentos reproduzíveis. Busco oportunidades em backend Python e engenharia de IA aplicada.
 
-<table>
-<tr>
-<td valign="top" width="33%">
+## Trajetória
+
+
+
+- **2023–2025 · 7º Ofício de Registro de Imóveis** — jovem aprendiz, operação de computadores.
+- **2025–2026 · 7º Ofício** — auxiliar de cartório, conferência de documentos e registros.
+- **Desde outubro de 2026 · Light** — estágio em dados, Databricks SQL e automações em Python.
+- **Formação** — Análise de Sistemas de Computação na Infnet, trilha Python da Rocketseat e programação Java no Senac.
+
+## Competências
+
+
+
+| Área | Tecnologias e práticas | Evidência |
+|:---|:---|:---|
+| Backend | Python, FastAPI, SQLAlchemy, JWT, APIs REST | [FormMaster](https://github.com/ArthurFigg/FormMaster) |
+| Dados e automação | SQL, pandas, Databricks, integração de serviços | [content-report-ai](https://github.com/ArthurFigg/content-report-ai) |
+| IA aplicada | LLMs, embeddings, RAG, avaliação | [rag-ajuste-fino](https://github.com/ArthurFigg/rag-ajuste-fino) |
+| Engenharia de software | pytest, especificações, revisão e Git | [claude-dev-flow](https://github.com/ArthurFigg/claude-dev-flow) · [jardim dos testes](https://arthurfigg.github.io/jardim-testes-que-pegam-erro/) |
+
+## Projetos em destaque
+
+
+
+
 
 ### [FormMaster](https://github.com/ArthurFigg/FormMaster)
-Plataforma web de formulários com triagem automática: a IA sugere perguntas e regras, e quem responde é classificado em grupos.
 
-`Python` `FastAPI` `SQLAlchemy`
+Plataforma de formulários com triagem automática por regras. O motor de classificação é isolado da API e do banco de dados, permitindo testar a lógica diretamente.
 
-</td>
-<td valign="top" width="34%">
+**Python · FastAPI · SQLAlchemy · JWT**
 
-### [claude-dev-flow](https://github.com/ArthurFigg/claude-dev-flow)
-Fluxo de desenvolvimento com Claude Code: briefing, specs verificáveis e conferências, para a IA implementar o que foi decidido.
+[Explorar código e documentação →](https://github.com/ArthurFigg/FormMaster)
 
-`Claude Code` `PowerShell`
+### [content-report-ai](https://github.com/ArthurFigg/content-report-ai)
 
-</td>
-<td valign="top" width="33%">
+Pipeline que transforma métricas exportadas do Instagram em uma análise de IA e um relatório PDF enviado por e-mail. A lógica de negócio é separada das integrações externas.
+
+**Python · pandas · Groq · pytest**
+
+[Explorar código e documentação →](https://github.com/ArthurFigg/content-report-ai)
 
 ### [rag-ajuste-fino](https://github.com/ArthurFigg/rag-ajuste-fino)
-Ajuste fino do modelo de busca de um RAG, medido contra uma prova de 46 perguntas. Resultado: empate estatístico.
 
-`Python` `sentence-transformers`
+Experimento de ajuste fino de embeddings para busca de notas. Ajuste fino de embeddings com 1.260 pares sintéticos de pergunta e trecho. Três intensidades avaliadas contra 46 perguntas usando o teste de McNemar. O resultado não mostrou melhoria estatisticamente comprovada.
 
-</td>
-</tr>
-</table>
+**Python · sentence-transformers · avaliação estatística**
 
-Mais medições publicadas em [jardim-rag](https://arthurfigg.github.io/jardim-rag/) e [jardim-testes-que-pegam-erro](https://arthurfigg.github.io/jardim-testes-que-pegam-erro/).
+[Explorar experimento e resultados →](https://github.com/ArthurFigg/rag-ajuste-fino)
 
----
+### [claude-dev-flow](https://github.com/ArthurFigg/claude-dev-flow)
 
-## 🛠️ Tecnologias
+Processo de desenvolvimento com IA baseado em especificações verificáveis, testes escritos antes do código e etapas de conferência. O README público registra 17 rodadas sem alteração dos testes pelo implementador e uma medição de revisão em 21/10/2026 que encontrou 8 de 9 erros escondidos que passavam nos testes.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Claude Code · Python · PowerShell · testes**
 
----
+[Explorar processo e documentação →](https://github.com/ArthurFigg/claude-dev-flow)
 
-## 🗂️ Meus repositórios por categoria
 
-| Categoria | O que tem | Qtd |
-|---|---|---|
-| [📌 Projetos de portfólio](#-projetos-de-portfólio) | Aplicações completas, cada uma com README detalhado | 8 |
-| [🤖 Fluxos de trabalho com IA](#-fluxos-de-trabalho-com-ia) | Como organizo o trabalho com Claude Code e outras IAs | 3 |
-| [🌱 Jardins digitais](#-jardins-digitais) | Pesquisas medidas, publicadas como sites de notas | 2 |
-| [📚 Estudos e exercícios](#-estudos-e-exercícios) | Exercícios de Python, Java, C e C# | 22 |
+## Pesquisas
 
-Cada categoria tem um tópico no GitHub: [`projeto-portfolio`](https://github.com/ArthurFigg?tab=repositories&q=topic%3Aprojeto-portfolio), [`fluxo-ia`](https://github.com/ArthurFigg?tab=repositories&q=topic%3Afluxo-ia), [`jardim-digital`](https://github.com/ArthurFigg?tab=repositories&q=topic%3Ajardim-digital) e [`estudos-e-exercicios`](https://github.com/ArthurFigg?tab=repositories&q=topic%3Aestudos-e-exercicios).
+| Questão | Publicação |
+|:---|:---|
+| RAG ou só a busca por palavras? | [Jardim RAG](https://arthurfigg.github.io/jardim-rag/) |
+| Seus testes pegam erro de verdade? | [Jardim dos testes](https://arthurfigg.github.io/jardim-testes-que-pegam-erro/) |
 
----
 
-## 📌 Projetos de portfólio
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [FormMaster](https://github.com/ArthurFigg/FormMaster) | Plataforma web de formulários com triagem automática: a IA sugere perguntas e regras, e quem responde é classificado em grupos | Python, FastAPI, SQLAlchemy |
-| [content-report-ai](https://github.com/ArthurFigg/content-report-ai) | Lê o CSV de métricas do Instagram de uma pasta, gera a interpretação por IA e envia um relatório em PDF por e-mail | Python, pandas, Groq |
-| [Clipboard_Manager](https://github.com/ArthurFigg/Clipboard_Manager) | Utilitário para Windows que monitora o clipboard, categoriza o que você copia e mantém um histórico pesquisável | Python, CustomTkinter |
-| [hardware_monitor](https://github.com/ArthurFigg/hardware_monitor) | Monitor de CPU, RAM e disco em tempo real, com notificações nativas do sistema | Python, CustomTkinter, psutil |
-| [Bestiario_dEd_python](https://github.com/ArthurFigg/Bestiario_dEd_python) | Site, API e terminal para pesquisar e analisar monstros de D&D 5e, com dados da API Open5e | Python, FastAPI, pandas |
-| [daily-news-pipeline-telegram](https://github.com/ArthurFigg/daily-news-pipeline-telegram) | Coleta newsletters financeiras por e-mail, guarda em SQLite e responde por um bot do Telegram | Python, SQLite, Telegram |
-| [timer-estudo](https://github.com/ArthurFigg/timer-estudo) | Timer de estudo com saldo de pausa, numa janela pequena sempre por cima das outras | Python, tkinter |
-| [rag-ajuste-fino](https://github.com/ArthurFigg/rag-ajuste-fino) | Ajuste fino do modelo de busca de um RAG, medido contra uma prova de 46 perguntas (resultado: empate estatístico) | Python, sentence-transformers |
-
----
-
-## 🤖 Fluxos de trabalho com IA
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [claude-dev-flow](https://github.com/ArthurFigg/claude-dev-flow) | Fluxo de desenvolvimento com Claude Code: briefing, specs verificáveis e conferências, para a IA implementar o que foi decidido | Claude Code, PowerShell |
-| [fila-propostas](https://github.com/ArthurFigg/fila-propostas) | A IA anota a falha de uma instrução com a prova, e você decide o que muda | Claude Code, PowerShell |
-| [instagram-util](https://github.com/ArthurFigg/instagram-util) | Bot do Telegram que lê um reel, acha o repositório citado e devolve uma ficha de fatos e uma nota para o Obsidian | Python, Gemini, Telegram |
-
----
-
-## 🌱 Jardins digitais
-
-| Jardim | Pergunta | Site |
-|---|---|---|
-| [jardim-rag](https://github.com/ArthurFigg/jardim-rag) | RAG ou só a busca por palavras? | [abrir](https://arthurfigg.github.io/jardim-rag/) |
-| [jardim-testes-que-pegam-erro](https://github.com/ArthurFigg/jardim-testes-que-pegam-erro) | Seus testes pegam erro de verdade? | [abrir](https://arthurfigg.github.io/jardim-testes-que-pegam-erro/) |
-
----
-
-## 📚 Estudos e exercícios
-
-<details>
-<summary><b>Python</b> (14)</summary>
-
-| Repositório | O que pratica |
-|---|---|
-| [estudo-python-api-crud-flask](https://github.com/ArthurFigg/estudo-python-api-crud-flask) | API CRUD de tarefas com Flask |
-| [estudo-python-api-rest-flask](https://github.com/ArthurFigg/estudo-python-api-rest-flask) | API de usuários e refeições de dieta, com SQLite |
-| [estudo-python-aplicacao-web-flask](https://github.com/ArthurFigg/estudo-python-aplicacao-web-flask) | Aplicação web de fichas de RPG |
-| [estudo-python-autenticacao-flask](https://github.com/ArthurFigg/estudo-python-autenticacao-flask) | Autenticação com sessão e SQLAlchemy |
-| [estudo-python-chat-flask-socketio](https://github.com/ArthurFigg/estudo-python-chat-flask-socketio) | Chat em tempo real com Socket.IO |
-| [estudo-python-pagamentos-pix-simulados](https://github.com/ArthurFigg/estudo-python-pagamentos-pix-simulados) | Pagamentos Pix simulados com QR Code |
-| [estudo-python-principios-solid](https://github.com/ArthurFigg/estudo-python-principios-solid) | E-commerce aplicando os princípios SOLID |
-| [estudo-python-principios-solid-ecommerce](https://github.com/ArthurFigg/estudo-python-principios-solid-ecommerce) | Carrinho, descontos e pagamentos simulados |
-| [estudo-python-orientacao-a-objetos-pygame](https://github.com/ArthurFigg/estudo-python-orientacao-a-objetos-pygame) | RPG por turnos com Pygame |
-| [estudo-python-rotas-flask](https://github.com/ArthurFigg/estudo-python-rotas-flask) | Rotas com Blueprints |
-| [estudo-python-crud-em-memoria](https://github.com/ArthurFigg/estudo-python-crud-em-memoria) | Agenda de contatos no terminal |
-| [estudo-python-lista-de-tarefas](https://github.com/ArthurFigg/estudo-python-lista-de-tarefas) | Lista de tarefas no terminal |
-| [estudo-python-gestao-de-estoque](https://github.com/ArthurFigg/estudo-python-gestao-de-estoque) | Gestão de estoque no terminal |
-| [estudo-python-analise-faturamento-pandas](https://github.com/ArthurFigg/estudo-python-analise-faturamento-pandas) | Análise de faturamento com Pandas e Matplotlib |
+- [Portfólio](https://github.com/ArthurFigg?tab=repositories&q=topic%3Aprojeto-portfolio)
+- [Fluxos de trabalho com IA](https://github.com/ArthurFigg?tab=repositories&q=topic%3Afluxo-ia)
+- [Jardins digitais](https://github.com/ArthurFigg?tab=repositories&q=topic%3Ajardim-digital)
+- [Estudos e exercícios](https://github.com/ArthurFigg?tab=repositories&q=topic%3Aestudos-e-exercicios)
 
 </details>
-
-<details>
-<summary><b>Java</b> (6)</summary>
-
-| Repositório | O que pratica |
-|---|---|
-| [estudo-java-biblioteca-orientacao-a-objetos](https://github.com/ArthurFigg/estudo-java-biblioteca-orientacao-a-objetos) | Sistema de biblioteca no terminal |
-| [estudo-java-calculo-media-precos](https://github.com/ArthurFigg/estudo-java-calculo-media-precos) | Média de preços com vetor de objetos |
-| [estudo-java-conta-bancaria](https://github.com/ArthurFigg/estudo-java-conta-bancaria) | Conta bancária: depósito e saque |
-| [estudo-java-excecoes](https://github.com/ArthurFigg/estudo-java-excecoes) | Tratamento de exceções |
-| [estudo-java-fundamentos-spring-boot](https://github.com/ArthurFigg/estudo-java-fundamentos-spring-boot) | Rotas e injeção de dependências com Spring Boot |
-| [estudo-java-logica-de-programacao](https://github.com/ArthurFigg/estudo-java-logica-de-programacao) | 12 exercícios de lógica |
-
-</details>
-
-<details>
-<summary><b>C e C#</b> (2)</summary>
-
-| Repositório | O que pratica |
-|---|---|
-| [estudo-c-arvores-openmp-trie-ip](https://github.com/ArthurFigg/estudo-c-arvores-openmp-trie-ip) | Árvore binária, OpenMP e busca de prefixo IP |
-| [estudo-csharp-logica-de-programacao](https://github.com/ArthurFigg/estudo-csharp-logica-de-programacao) | 12 exercícios de lógica em C# |
-
-</details>
-
----
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arthur-figueiredo-)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arthurmalagris@gmail.com)
-
----
