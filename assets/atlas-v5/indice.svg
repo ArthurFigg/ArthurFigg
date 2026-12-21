@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150">
+<defs><linearGradient id="fundo" x2="1" y2=".2"><stop stop-color="#162019"/><stop offset=".52" stop-color="#1a251e"/><stop offset="1" stop-color="#162019"/></linearGradient><linearGradient id="placa"><stop stop-color="#202d24" stop-opacity=".97"/><stop offset="1" stop-color="#18241d" stop-opacity=".97"/></linearGradient></defs>
+<style>
+.route{stroke-dasharray:2 11;animation:route 7s linear infinite}.glow{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}
+@keyframes route{to{stroke-dashoffset:-104}}@keyframes pulse{50%{opacity:.45;transform:scale(.72)}}
+@media(prefers-reduced-motion:reduce){.route,.glow{animation:none}}
+text{paint-order:stroke;stroke:#162019;stroke-width:.7px;stroke-linejoin:round}
+</style>
+<rect width="960" height="150" fill="url(#fundo)"/>
+<path d="M0 149H960" stroke="#dfc08a" stroke-opacity=".18"/>
+<path class="route" d="M42 0V150" stroke="#dfc08a" stroke-opacity=".74" stroke-width="1.5" fill="none"/>
+<circle class="glow" cx="42" cy="75" r="12" fill="#dfc08a" opacity=".18"/>
+<circle cx="42" cy="75" r="4" fill="#dfc08a"/>
+<path d="M67 18H918L930 30V120L918 132H67L55 120V30Z" fill="url(#placa)" stroke="#dfc08a" stroke-opacity=".45"/>
+<text x="78" y="52" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#dfc08a">ÍNDICE DE REPOSITÓRIOS</text>
+<text x="77" y="91" font-family="Georgia,serif" font-size="27" fill="#f2e4c9">Explore por território</text>
+<text x="78" y="119" font-family="Arial,sans-serif" font-size="14" fill="#c8d3c4">Quatro caminhos para encontrar o trabalho pelo assunto.</text>
+<path d="M785 76h92m-10-10 10 10-10 10" fill="none" stroke="#dfc08a" stroke-width="1.4"/>
+</svg>

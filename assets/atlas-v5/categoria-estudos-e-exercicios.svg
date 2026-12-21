@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112">
+<defs><linearGradient id="fundo" x2="1" y2=".2"><stop stop-color="#162019"/><stop offset=".52" stop-color="#1a251e"/><stop offset="1" stop-color="#162019"/></linearGradient><linearGradient id="placa"><stop stop-color="#202d24" stop-opacity=".97"/><stop offset="1" stop-color="#18241d" stop-opacity=".97"/></linearGradient></defs>
+<style>
+.route{stroke-dasharray:2 11;animation:route 7s linear infinite}.glow{transform-box:fill-box;transform-origin:center;animation:pulse 3s ease-in-out infinite}
+@keyframes route{to{stroke-dashoffset:-104}}@keyframes pulse{50%{opacity:.45;transform:scale(.72)}}
+@media(prefers-reduced-motion:reduce){.route,.glow{animation:none}}
+text{paint-order:stroke;stroke:#162019;stroke-width:.7px;stroke-linejoin:round}
+</style>
+<rect width="960" height="112" fill="url(#fundo)"/>
+<path d="M0 111H960" stroke="#b8d0bb" stroke-opacity=".18"/>
+<path class="route" d="M42 0V112" stroke="#b8d0bb" stroke-opacity=".74" stroke-width="1.5" fill="none"/>
+<circle class="glow" cx="42" cy="56" r="12" fill="#b8d0bb" opacity=".18"/>
+<circle cx="42" cy="56" r="4" fill="#b8d0bb"/>
+<path d="M67 18H918L930 30V82L918 94H67L55 82V30Z" fill="url(#placa)" stroke="#b8d0bb" stroke-opacity=".45"/>
+<text x="81" y="48" font-family="Georgia,serif" font-size="23" fill="#f2e4c9">Estudos e exercícios</text>
+<text x="82" y="75" font-family="Arial,sans-serif" font-size="14" fill="#c8d3c4">Prática de linguagens, fundamentos e aplicações</text>
+<path d="M763 33v46" stroke="#b8d0bb" stroke-opacity=".36"/>
+<text x="799" y="53" font-family="Georgia,serif" font-size="21" fill="#b8d0bb">22</text>
+<text x="798" y="73" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.2" fill="#c8d3c4">REPOSITÓRIOS</text>
+<path d="M887 56h22m-7-7 7 7-7 7" fill="none" stroke="#b8d0bb" stroke-width="1.5"/>
+</svg>
