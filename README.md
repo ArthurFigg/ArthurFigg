@@ -83,6 +83,16 @@ Processo de desenvolvimento com IA baseado em especificações verificáveis, te
 [Explorar processo e documentação →](https://github.com/ArthurFigg/claude-dev-flow)
 
 
+## Outros projetos do portfólio
+
+| Projeto | O que entrega |
+|:---|:---|
+| [Bestiário de D&D 5e](https://github.com/ArthurFigg/Bestiario_dEd_python) | Site, API e ferramenta de terminal para pesquisar monstros de D&D usando dados da Open5e.<br>**Python · FastAPI · SQLite** |
+| [Clipboard Manager](https://github.com/ArthurFigg/Clipboard_Manager) | Histórico pesquisável que categoriza textos, imagens e arquivos copiados no Windows.<br>**Python · CustomTkinter · SQLite** |
+| [Monitor de Hardware](https://github.com/ArthurFigg/hardware_monitor) | Mostra CPU, memória, disco, temperatura e placa de vídeo com avisos em português.<br>**Python · CustomTkinter · psutil** |
+| [Daily News Pipeline](https://github.com/ArthurFigg/daily-news-pipeline-telegram) | Coleta newsletters financeiras, guarda as notícias em SQLite e permite buscá-las pelo Telegram.<br>**Python · IMAP · SQLite · Telegram** |
+| [Timer de estudo](https://github.com/ArthurFigg/timer-estudo) | Timer com saldo de pausa e cenas animadas em pixel art.<br>**Python · tkinter · pygame-ce** |
+
 ## Pesquisas
 
 | Questão | Publicação |
